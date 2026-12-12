@@ -5,7 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>서도현 | Architect Portfolio - 파리의 0.3mm</title>
     <link rel="stylesheet" href="styles.css">
-    <!-- FontAwesome 아이콘 -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
@@ -25,10 +24,10 @@
     </header>
 
     <!-- 01. Hero 섹션 -->
-    <section id="hero" class="hero-section" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.8)), url('assets/images/img_01_hero.jpg');">
-        <div class="hero-content">
+    <section id="hero" class="hero-section" style="background-image: linear-gradient(to right, rgba(9, 15, 12, 0.9) 35%, rgba(9, 15, 12, 0.35)), url('assets/images/img_01_hero.jpg');">
+        <div class="hero-content reveal">
             <span class="badge">ARCHITECTURAL DESIGNER & RESEARCHER</span>
-            <h1>빛이 머무는 그릇을 깎다</h1>
+            <h1>빛이 머무는<br>그릇을 깎다</h1>
             <p class="hero-sub">파리 장 누벨 건축사무소 인턴 · 파리 벨빌 국립건축학교 석사과정</p>
             <p class="hero-desc">언제나 0.3mm 제도 샤프를 쥐고, 1mm의 오차도 없이 빛과 재료의 물성을 탐구하는 건축가 서도현입니다.</p>
             <div class="hero-btns">
@@ -38,8 +37,8 @@
         </div>
     </section>
 
-    <!-- 02. Profile 섹션 -->
-    <section id="profile" class="profile-section">
+    <!-- 02. Profile 섹션 (이력 / 연대기 / 인터뷰 전환 탭 포함) -->
+    <section id="profile" class="profile-section reveal">
         <div class="section-title-wrap">
             <span class="section-num">02</span>
             <h2>PROFILE / ABOUT</h2>
@@ -51,47 +50,88 @@
                 <img src="assets/images/img_02_profile.jpg" alt="서도현 프로필 사진" class="profile-img">
                 <div class="character-sheet-link">
                     <a href="assets/images/character_sheet.png" target="_blank" class="btn-sheet">
-                        <i class="fa-solid fa-id-card"></i> 3각도 캐릭터 시트 보기 (과제 필수제출)
+                        <i class="fa-solid fa-id-card"></i> 3각도 캐릭터 시트 보기
                     </a>
                 </div>
             </div>
             
             <div class="profile-info">
                 <div class="info-header">
-                    <h3>서도현 <span class="eng-name">Seo Do-hyun</span></h3>
+                    <div>
+                        <h3>서도현 <span class="eng-name">Seo Do-hyun</span></h3>
+                        <p class="quote-line">"건축은 빛이 머무는 그릇을 깎는 일이다."</p>
+                    </div>
                     <span class="tag">INTP · 파리의 0.3mm</span>
                 </div>
-                
-                <table class="info-table">
-                    <tr><th>출생</th><td>1998년 8월 15일 (서울시 강남구 출생)</td></tr>
-                    <tr><th>신체 / 혈액형</th><td>178cm · 70kg · O형 (270mm)</td></tr>
-                    <tr><th>학력</th><td>명지대학교 건축대학 건축학과 졸업 (17학번)<br>프랑스 파리 벨빌 국립건축학교(ENSA Paris-Belleville) 석사 재학</td></tr>
-                    <tr><th>경력</th><td>파리 장 누벨 건축사무소 (Ateliers Jean Nouvel) 인턴</td></tr>
-                    <tr><th>병역</th><td>육군 제7보병사단 병장 만기전역 (21.02 ~ 21.08)</td></tr>
-                    <tr><th>관심 분야</th><td>빛과 그림자의 물성 제어, 산업 유산 도시 재생, 더블 스킨 파사드 디테일</td></tr>
-                </table>
 
-                <div class="timeline">
-                    <h4>CAREER TIMELINE</h4>
-                    <div class="timeline-item">
-                        <span class="time">2025 - 현재</span>
-                        <p><strong>Ateliers Jean Nouvel (Paris)</strong> - 건축 설계 인턴 및 파사드 목업 연구</p>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="time">2023 - 현재</span>
-                        <p><strong>ENSA Paris-Belleville</strong> - 건축학 석사 과정 (도시 재생 & 외피 디자인 전공)</p>
-                    </div>
-                    <div class="timeline-item">
-                        <span class="time">2017 - 2023</span>
-                        <p><strong>명지대학교 건축대학</strong> - 건축학과 학사 최우수 졸업 (17학번)</p>
+                <!-- 프로필 전환 탭 메뉴 -->
+                <div class="tab-menu">
+                    <button class="tab-btn active" onclick="switchTab('tab-spec', this)">기본 이력 & 스펙</button>
+                    <button class="tab-btn" onclick="switchTab('tab-timeline', this)">커리어 연대기</button>
+                    <button class="tab-btn" onclick="switchTab('tab-interview', this)">인터뷰 & TMI</button>
+                </div>
+
+                <!-- 탭 1: 기본 이력 & 스펙 -->
+                <div id="tab-spec" class="tab-content active">
+                    <table class="info-table">
+                        <tr><th>출생</th><td>1998년 8월 15일 (서울시 강남구 출생)</td></tr>
+                        <tr><th>신체 / 혈액형</th><td>178cm · 70kg · O형 · 270mm</td></tr>
+                        <tr><th>학력</th><td>명지대학교 건축대학 건축학과 졸업 (17학번)<br>프랑스 파리 벨빌 국립건축학교(ENSA Paris-Belleville) 석사 재학</td></tr>
+                        <tr><th>경력</th><td>파리 장 누벨 건축사무소 (Ateliers Jean Nouvel) 인턴 (2025~)</td></tr>
+                        <tr><th>병역</th><td>육군 제7보병사단 병장 만기전역 (2021.02 ~ 2021.08)</td></tr>
+                        <tr><th>핵심 역량</th><td>빛과 그림자 물성 제어, 산업 유산 도시 재생, 더블 스킨 파사드 디테일</td></tr>
+                        <tr><th>사용 툴</th><td>Rhino 3D, Grasshopper, AutoCAD, Revit, Enscape, Adobe CC</td></tr>
+                    </table>
+                </div>
+
+                <!-- 탭 2: 커리어 연대기 -->
+                <div id="tab-timeline" class="tab-content">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                            <span class="time">2025 - 현재</span>
+                            <p><strong>Ateliers Jean Nouvel (Paris)</strong><br>건축 설계 인턴 및 금속·유리 이중 외피(Double Skin) 파사드 목업 연구 참여</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time">2023 - 현재</span>
+                            <p><strong>ENSA Paris-Belleville (파리 벨빌 국립건축학교)</strong><br>건축학 석사 과정 재학 — 수변 공공건축 및 도시 재생 스튜디오</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time">2021.02 - 2021.08</span>
+                            <p><strong>대한민국 육군 제7보병사단</strong><br>병장 만기전역 — 극한의 지형 속에서 지형 분석과 구조적 직관을 체득</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time">2017 - 2023</span>
+                            <p><strong>명지대학교 건축대학 건축학과 (17학번)</strong><br>건축학 학사 졸업 및 졸업작품전 '용산 폐철도 기지 도시재생안' 우수작 선정</p>
+                        </div>
                     </div>
                 </div>
+
+                <!-- 탭 3: 매거진 미니 인터뷰 & TMI -->
+                <div id="tab-interview" class="tab-content">
+                    <div class="interview-box">
+                        <div class="qna-item">
+                            <h4>Q. 왜 별명이 '파리의 0.3mm'인가요?</h4>
+                            <p>학부 17학번 시절부터 지금까지 주머니에 항상 0.3mm 제도용 샤프를 넣고 다닙니다. 디지털 렌더링이 화려해질수록 종이 위에 긋는 0.3mm 선 하나의 정확도가 건물의 디테일을 결정한다고 믿기 때문입니다.</p>
+                        </div>
+                        <div class="qna-item">
+                            <h4>Q. 밤샘 설계 후 파리에서의 루틴이 있다면?</h4>
+                            <p>새벽 작업이 끝나면 에스프레소 한 잔을 마신 뒤 센강변을 따라 5km 러닝을 합니다. 아침 햇살이 강물과 건물 외벽에 반사되는 각도를 직접 관찰하는 시간이 최고의 영감이 됩니다.</p>
+                        </div>
+                        <div class="tmi-tags">
+                            <span>#INTP_디테일집착러</span>
+                            <span>#몰스킨_스케치북_14권째</span>
+                            <span>#센강변_모닝러닝</span>
+                            <span>#에스프레소_마니아</span>
+                        </div>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
 
     <!-- 03. Story 섹션 -->
-    <section id="story" class="story-section">
+    <section id="story" class="story-section reveal">
         <div class="section-title-wrap">
             <span class="section-num">03</span>
             <h2>ROUTINE & STORY</h2>
@@ -104,7 +144,7 @@
                     <img src="assets/images/img_03_campus.jpg" alt="캠퍼스 일상">
                 </div>
                 <div class="story-body">
-                    <span class="story-tag">CAMPUS LIFE</span>
+                    <span class="story-tag">CAMPUS LIFE · BELLEVILLE</span>
                     <h3>벨빌 언덕과 파리의 일상 스케치</h3>
                     <p>주말이면 몰스킨 스케치북을 들고 파리 마레 지구와 벨빌 언덕을 걷습니다. 오래된 석조 건물이 품은 시간의 흔적을 0.3mm 선으로 기록하며, 과거와 현대가 공존하는 디테일을 연구합니다.</p>
                 </div>
@@ -115,7 +155,7 @@
                     <img src="assets/images/img_04_work.jpg" alt="업무 현장">
                 </div>
                 <div class="story-body">
-                    <span class="story-tag">STUDIO WORK</span>
+                    <span class="story-tag">STUDIO WORK · JEAN NOUVEL</span>
                     <h3>장 누벨 사무소에서의 디테일 집착</h3>
                     <p>파리 장 누벨 사무소에서 빛의 투과율과 물성을 실험하는 모형 작업에 몰두합니다. CAD 도면과 3D 시뮬레이션을 오가며, 빛이 공간에 닿는 매 순간을 설계합니다.</p>
                 </div>
@@ -124,11 +164,11 @@
     </section>
 
     <!-- 04. Portfolio 섹션 -->
-    <section id="portfolio" class="portfolio-section">
+    <section id="portfolio" class="portfolio-section reveal">
         <div class="section-title-wrap">
             <span class="section-num">04</span>
             <h2>PORTFOLIO & WORKS</h2>
-            <p class="sub-title">빛과 구조, 역사를 담아내는 건축 프로젝트</p>
+            <p class="sub-title">빛과 구조, 역사를 담아내는 대표 건축 프로젝트 (카드를 클릭해 상세 보기)</p>
         </div>
 
         <div class="portfolio-grid">
@@ -138,10 +178,10 @@
                     <img src="assets/images/img_05_proj1.jpg" alt="Seine Light Pavilion">
                 </div>
                 <div class="proj-content">
-                    <span class="proj-tag">Academic · Paris</span>
+                    <span class="proj-tag">Academic · Paris (2024)</span>
                     <h3>Seine Light Pavilion</h3>
-                    <p>센강 수변 문화 공간을 위한 빛 투과형 파빌리온 설계</p>
-                    <span class="more-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></span>
+                    <p>센강 수변 문화 공간을 위한 타공 알루미늄 빛 투과형 파빌리온 설계</p>
+                    <span class="more-btn">설계 개요 보기 <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </div>
 
@@ -151,10 +191,10 @@
                     <img src="assets/images/img_06_proj2.jpg" alt="Yongsan Adaptive Reuse">
                 </div>
                 <div class="proj-content">
-                    <span class="proj-tag">Graduation Work · Seoul</span>
+                    <span class="proj-tag">Graduation Work · Seoul (2023)</span>
                     <h3>Yongsan Rail-Yard Reuse</h3>
                     <p>용산 폐철도 기지 보존 및 수직 보행 공원 마스터플랜</p>
-                    <span class="more-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></span>
+                    <span class="more-btn">설계 개요 보기 <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </div>
 
@@ -164,17 +204,17 @@
                     <img src="assets/images/img_07_proj3.jpg" alt="Facade Study">
                 </div>
                 <div class="proj-content">
-                    <span class="proj-tag">Internship · Ateliers Jean Nouvel</span>
+                    <span class="proj-tag">Internship · Jean Nouvel (2025)</span>
                     <h3>Facade Mock-up Study</h3>
                     <p>알루미늄 및 유리 이중 외피 3D 시뮬레이션 및 목업 연구</p>
-                    <span class="more-btn">자세히 보기 <i class="fa-solid fa-arrow-right"></i></span>
+                    <span class="more-btn">설계 개요 보기 <i class="fa-solid fa-arrow-right"></i></span>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- 05. Highlight & Contact 섹션 -->
-    <section id="contact" class="contact-section">
+    <section id="contact" class="contact-section reveal">
         <div class="section-title-wrap">
             <span class="section-num">05</span>
             <h2>HIGHLIGHT & CONTACT</h2>
@@ -197,16 +237,16 @@
                     <p class="desc">프로젝트 협업, 학술 교류, 건축 디테일 연구 제안은 아래 연락처로 편하게 연락 주시기 바랍니다.</p>
                     <ul class="contact-list">
                         <li><i class="fa-regular fa-envelope"></i> dohyun.seo@ensapb.fr</li>
-                        <li><i class="fa-solid fa-location-dot"></i> Paris, France / Seoul, Korea</li>
+                        <li><i class="fa-solid fa-location-dot"></i> Paris, France / Gangnam, Seoul</li>
                         <li><i class="fa-brands fa-instagram"></i> @dohyun_archi.0.3</li>
                         <li><i class="fa-brands fa-linkedin"></i> linkedin.com/in/dohyun-seo</li>
                     </ul>
                 </div>
                 <div class="contact-form">
-                    <form onsubmit="alert('메시지가 전송되었습니다!'); return false;">
+                    <form onsubmit="alert('서도현 건축가에게 메시지가 전송되었습니다!'); return false;">
                         <input type="text" placeholder="성함 / 소속" required>
                         <input type="email" placeholder="이메일 주소" required>
-                        <textarea placeholder="메시지를 입력하세요" rows="4" required></textarea>
+                        <textarea placeholder="메시지를 입력하세요" rows="3" required></textarea>
                         <button type="submit" class="btn primary-btn send-btn">메시지 보내기</button>
                     </form>
                 </div>
@@ -214,53 +254,53 @@
         </div>
     </section>
 
-    <!-- 모달창 1 (Seine Light Pavilion) -->
+    <!-- 모달창 1 -->
     <div id="modal1" class="modal">
         <div class="modal-content">
             <span class="close-btn" onclick="closeModal('modal1')">&times;</span>
             <div class="modal-body">
                 <img src="assets/images/img_05_proj1.jpg" alt="Seine Light Pavilion">
                 <h3>Seine Light Pavilion (센강 빛의 파빌리온)</h3>
-                <p class="modal-meta">2024 | ENSA Paris-Belleville M1 Studio</p>
+                <p class="modal-meta">2024 · ENSA Paris-Belleville M1 Studio · 대지면적 1,450㎡</p>
                 <p class="modal-desc">
-                    태양의 고도와 시간에 따라 타공 알루미늄 패널의 빛 투과율이 변하는 친환경 수변 문화 공간입니다. 센강의 물결과 빛의 반사를 내부 공간으로 끌어들이는 음영 시뮬레이션을 통해 구조적이고 유기적인 공공 파빌리온을 설계했습니다.
+                    태양의 고도와 시간대에 따라 타공 알루미늄 패널의 빛 투과율이 변하는 친환경 수변 문화 공간입니다. 센강의 물결과 빛의 반사를 노출 콘크리트 내부 공간으로 끌어들이는 일조 시뮬레이션을 통해 유기적인 공공 파빌리온을 설계했습니다.
                 </p>
             </div>
         </div>
     </div>
 
-    <!-- 모달창 2 (Yongsan Rail-Yard) -->
+    <!-- 모달창 2 -->
     <div id="modal2" class="modal">
         <div class="modal-content">
             <span class="close-btn" onclick="closeModal('modal2')">&times;</span>
             <div class="modal-body">
                 <img src="assets/images/img_06_proj2.jpg" alt="Yongsan Rail-Yard">
                 <h3>Yongsan Rail-Yard Adaptive Reuse (용산 폐철도 기지 재생)</h3>
-                <p class="modal-meta">2023 | 명지대학교 건축학과 졸업작품 (우수작)</p>
+                <p class="modal-meta">2023 · 명지대학교 건축학과 졸업작품 (우수작) · 연면적 12,800㎡</p>
                 <p class="modal-desc">
-                    서울 도심 속 방치된 옛 철도 정비창 부지를 보존하면서, 시민을 위한 수직형 보행 공원과 아카이브 센터로 재해석한 마스터플랜입니다. 과거 산업 유산의 철골 구조를 유지하며 새로운 문화적 거점을 구축하는 도시재생 안을 제시했습니다.
+                    서울 도심 속 단절된 옛 적벽돌 철도 정비창 부지를 보존하면서, 시민을 위한 공중 보행 공원과 건축 아카이브 센터로 재해석한 마스터플랜입니다. 과거 산업 유산의 철골 트러스 구조를 유지하며 새로운 도시적 거점을 구축했습니다.
                 </p>
             </div>
         </div>
     </div>
 
-    <!-- 모달창 3 (Facade Mock-up Study) -->
+    <!-- 모달창 3 -->
     <div id="modal3" class="modal">
         <div class="modal-content">
             <span class="close-btn" onclick="closeModal('modal3')">&times;</span>
             <div class="modal-body">
                 <img src="assets/images/img_07_proj3.jpg" alt="Facade Study">
                 <h3>Glass & Steel Facade Mock-up Study</h3>
-                <p class="modal-meta">2025 | Ateliers Jean Nouvel Internship Project</p>
+                <p class="modal-meta">2025 · Ateliers Jean Nouvel Internship Project · 외피 디테일 연구</p>
                 <p class="modal-desc">
-                    파리 장 누벨 사무소 인턴십 과정에서 진행한 이중 외피(Double Skin) 디테일 연구입니다. 주변 도시 풍경과 하늘빛을 자연스럽게 투영하기 위한 아노다이징 알루미늄 루버 및 유리 패널의 디테일 조인트, 일조 분석 시뮬레이션을 담당했습니다.
+                    파리 장 누벨 사무소 인턴십 과정에서 진행한 이중 외피(Double Skin) 디테일 연구입니다. 주변 도시 풍경과 하늘빛을 자연스럽게 투영하기 위한 아노다이징 알루미늄 루버 및 유리 패널의 조인트 디테일, 열환경 분석 시뮬레이션을 담당했습니다.
                 </p>
             </div>
         </div>
     </div>
 
     <footer>
-        <p>© 2026 Seo Do-hyun. All Rights Reserved. Built with AI & Web Technologies.</p>
+        <p>© 2026 Seo Do-hyun (파리의 0.3mm). All Rights Reserved.</p>
     </footer>
 
     <script src="script.js"></script>
