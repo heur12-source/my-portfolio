@@ -1,14 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700&family=Playfair+Display:wght@400;700&display=swap');
 
 :root {
-    --bg-main: #0a0f0d;
-    --bg-card: #111916;
-    --border-color: #1e2d27;
-    --deep-green: #1b5e3a;
-    --deep-green-hover: #14472c;
-    --accent-green: #2ea866;
-    --text-main: #e8efec;
-    --text-muted: #8ea399;
+    --bg-main: #120e0c;
+    --bg-card: #1b1512;
+    --border-color: #2e241f;
+    --deep-brown: #5c3a21;
+    --deep-brown-hover: #472c18;
+    --accent-brown: #c28554;
+    --text-main: #f0ebe6;
+    --text-muted: #a6988e;
 }
 
 * {
@@ -47,7 +47,7 @@ header {
     position: fixed;
     top: 0;
     width: 100%;
-    background-color: rgba(10, 15, 13, 0.92);
+    background-color: rgba(18, 14, 12, 0.92);
     border-bottom: 1px solid var(--border-color);
     z-index: 1000;
     backdrop-filter: blur(10px);
@@ -67,7 +67,7 @@ header {
     font-weight: 700;
     font-size: 1.3rem;
     letter-spacing: 1.5px;
-    color: var(--accent-green);
+    color: var(--accent-brown);
 }
 
 .logo .subtitle {
@@ -91,7 +91,7 @@ header {
 }
 
 .nav-links a:hover {
-    color: var(--accent-green);
+    color: var(--accent-brown);
 }
 
 /* 공통 섹션 스타일 */
@@ -110,7 +110,7 @@ section {
     display: block;
     font-family: 'Playfair Display', serif;
     font-size: 1.2rem;
-    color: var(--accent-green);
+    color: var(--accent-brown);
     font-weight: 700;
     margin-bottom: 0.5rem;
 }
@@ -145,9 +145,9 @@ section {
 }
 
 .badge {
-    background-color: rgba(27, 94, 58, 0.3);
-    border: 1px solid var(--accent-green);
-    color: var(--accent-green);
+    background-color: rgba(92, 58, 33, 0.35);
+    border: 1px solid var(--accent-brown);
+    color: var(--accent-brown);
     padding: 0.4rem 1rem;
     font-size: 0.75rem;
     font-weight: 700;
@@ -168,14 +168,14 @@ section {
 
 .hero-sub {
     font-size: 1.15rem;
-    color: var(--accent-green);
+    color: var(--accent-brown);
     font-weight: 500;
     margin-bottom: 1rem;
 }
 
 .hero-desc {
     font-size: 1rem;
-    color: #c2d1ca;
+    color: #d6ccc4;
     margin-bottom: 2.5rem;
     line-height: 1.7;
 }
@@ -191,26 +191,26 @@ section {
 }
 
 .primary-btn {
-    background-color: var(--deep-green);
-    border: 1px solid var(--accent-green);
+    background-color: var(--deep-brown);
+    border: 1px solid var(--accent-brown);
     color: #ffffff;
 }
 
 .primary-btn:hover {
-    background-color: var(--deep-green-hover);
+    background-color: var(--deep-brown-hover);
     transform: translateY(-2px);
 }
 
 .secondary-btn {
-    background-color: rgba(17, 25, 22, 0.7);
+    background-color: rgba(27, 21, 18, 0.75);
     border: 1px solid var(--border-color);
     color: var(--text-main);
     margin-left: 1rem;
 }
 
 .secondary-btn:hover {
-    background-color: #192621;
-    border-color: var(--accent-green);
+    background-color: #261d19;
+    border-color: var(--accent-brown);
 }
 
 /* 02. Profile 섹션 */
@@ -246,9 +246,9 @@ section {
     display: inline-block;
     width: 100%;
     padding: 0.75rem;
-    background-color: rgba(27, 94, 58, 0.2);
-    border: 1px dashed var(--accent-green);
-    color: var(--accent-green);
+    background-color: rgba(92, 58, 33, 0.25);
+    border: 1px dashed var(--accent-brown);
+    color: var(--accent-brown);
     font-size: 0.85rem;
     font-weight: 600;
     border-radius: 4px;
@@ -256,7 +256,7 @@ section {
 }
 
 .btn-sheet:hover {
-    background-color: var(--deep-green);
+    background-color: var(--deep-brown);
     color: #ffffff;
 }
 
@@ -288,17 +288,17 @@ section {
 
 .quote-line {
     font-size: 0.9rem;
-    color: var(--accent-green);
+    color: var(--accent-brown);
     font-style: italic;
 }
 
 .info-header .tag {
     font-size: 0.8rem;
-    background: rgba(27, 94, 58, 0.25);
+    background: rgba(92, 58, 33, 0.3);
     border: 1px solid var(--border-color);
     padding: 0.3rem 0.75rem;
     border-radius: 4px;
-    color: var(--accent-green);
+    color: var(--accent-brown);
     font-weight: 600;
 }
 
@@ -325,13 +325,13 @@ section {
 }
 
 .tab-btn:hover {
-    border-color: var(--accent-green);
+    border-color: var(--accent-brown);
     color: #ffffff;
 }
 
 .tab-btn.active {
-    background-color: var(--deep-green);
-    border-color: var(--accent-green);
+    background-color: var(--deep-brown);
+    border-color: var(--accent-brown);
     color: #ffffff;
 }
 
@@ -353,7 +353,7 @@ section {
     text-align: left;
     width: 115px;
     padding: 0.75rem 0;
-    color: var(--accent-green);
+    color: var(--accent-brown);
     font-size: 0.85rem;
     vertical-align: top;
 }
@@ -391,12 +391,12 @@ section {
     width: 10px;
     height: 10px;
     border-radius: 50%;
-    background-color: var(--accent-green);
+    background-color: var(--accent-brown);
 }
 
 .timeline-item .time {
     font-size: 0.78rem;
-    color: var(--accent-green);
+    color: var(--accent-brown);
     font-weight: 700;
 }
 
@@ -419,7 +419,7 @@ section {
 
 .qna-item h4 {
     font-size: 0.92rem;
-    color: var(--accent-green);
+    color: var(--accent-brown);
     margin-bottom: 0.3rem;
 }
 
@@ -439,8 +439,8 @@ section {
 
 .tmi-tags span {
     font-size: 0.78rem;
-    background-color: rgba(27, 94, 58, 0.25);
-    color: var(--accent-green);
+    background-color: rgba(92, 58, 33, 0.3);
+    color: var(--accent-brown);
     padding: 0.3rem 0.65rem;
     border-radius: 20px;
 }
@@ -462,7 +462,7 @@ section {
 
 .story-card:hover {
     transform: translateY(-5px);
-    border-color: var(--accent-green);
+    border-color: var(--accent-brown);
 }
 
 .story-img-wrap {
@@ -482,7 +482,7 @@ section {
 
 .story-tag {
     font-size: 0.75rem;
-    color: var(--accent-green);
+    color: var(--accent-brown);
     font-weight: 700;
     letter-spacing: 1px;
 }
@@ -517,7 +517,7 @@ section {
 
 .proj-card:hover {
     transform: translateY(-5px);
-    border-color: var(--accent-green);
+    border-color: var(--accent-brown);
 }
 
 .proj-img {
@@ -563,7 +563,7 @@ section {
 
 .more-btn {
     font-size: 0.82rem;
-    color: var(--accent-green);
+    color: var(--accent-brown);
     font-weight: 600;
 }
 
@@ -593,7 +593,7 @@ section {
 .banner-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(10, 15, 13, 0.95) 20%, rgba(10, 15, 13, 0.3));
+    background: linear-gradient(to top, rgba(18, 14, 12, 0.95) 20%, rgba(18, 14, 12, 0.3));
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
@@ -646,7 +646,7 @@ section {
 }
 
 .contact-list i {
-    color: var(--accent-green);
+    color: var(--accent-brown);
     width: 18px;
 }
 
@@ -667,7 +667,7 @@ section {
 }
 
 .contact-form input:focus, .contact-form textarea:focus {
-    border-color: var(--accent-green);
+    border-color: var(--accent-brown);
     outline: none;
 }
 
@@ -690,7 +690,7 @@ section {
 
 .modal-content {
     background-color: var(--bg-card);
-    border: 1px solid var(--accent-green);
+    border: 1px solid var(--accent-brown);
     border-radius: 12px;
     max-width: 600px;
     width: 100%;
@@ -716,7 +716,7 @@ section {
 }
 
 .close-btn:hover {
-    color: var(--accent-green);
+    color: var(--accent-brown);
 }
 
 .modal-body {
@@ -739,7 +739,7 @@ section {
 
 .modal-meta {
     font-size: 0.8rem;
-    color: var(--accent-green);
+    color: var(--accent-brown);
     font-weight: 600;
     margin-bottom: 0.8rem;
 }
@@ -760,7 +760,7 @@ footer {
     color: var(--text-muted);
 }
 
-/* 반응형 모바일 (체크리스트 5번 항목 대응) */
+/* 반응형 모바일 */
 @media (max-width: 992px) {
     .profile-grid, .story-grid, .contact-container {
         grid-template-columns: 1fr;
