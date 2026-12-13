@@ -53,6 +53,10 @@
                         <i class="fa-solid fa-id-card"></i> 3각도 캐릭터 시트 보기
                     </a>
                 </div>
+                <div class="archive-meta">
+                    <span>ARCHITECT FACT SHEET</span>
+                    <span>UPDATED 2026.12</span>
+                </div>
             </div>
             
             <div class="profile-info">
@@ -64,77 +68,60 @@
                     <span class="tag">INTP · 파리의 0.3mm</span>
                 </div>
 
-                <!-- 프로필 전환 탭 메뉴 -->
-                <div class="tab-menu">
-                    <button class="tab-btn active" onclick="switchTab('tab-spec', this)">기본 이력 & 스펙</button>
-                    <button class="tab-btn" onclick="switchTab('tab-timeline', this)">커리어 연대기</button>
-                    <button class="tab-btn" onclick="switchTab('tab-interview', this)">인터뷰 & TMI</button>
-                </div>
+                <!-- 기본 이력 & 스펙 (상시 노출) -->
+                <table class="info-table">
+                    <tr><th>출생</th><td>1998년 8월 15일 (서울시 강남구 출생)</td></tr>
+                    <tr><th>신체 / 혈액형</th><td>178cm · 70kg · O형 · 270mm</td></tr>
+                    <tr><th>학력</th><td>명지대학교 건축대학 건축학과 졸업 (17학번 · 2024)<br>프랑스 파리 벨빌 국립건축학교(ENSA Paris-Belleville) 석사 졸업 (2024 ~ 2026)</td></tr>
+                    <tr><th>경력</th><td>파리 장 누벨 건축사무소 (Ateliers Jean Nouvel) 건축가 입사 (2026~)</td></tr>
+                    <tr><th>병역</th><td>육군 제7보병사단 병장 만기전역 (2021.02 ~ 2022.08)</td></tr>
+                    <tr><th>핵심 역량</th><td>빛과 그림자 물성 제어, 산업 유산 도시 재생, 더블 스킨 파사드 디테일</td></tr>
+                    <tr><th>사용 툴</th><td>Rhino 3D, Grasshopper, AutoCAD, Revit, Enscape, Adobe CC</td></tr>
+                </table>
 
-                <!-- 탭 1: 기본 이력 & 스펙 -->
-                <div id="tab-spec" class="tab-content active">
-                    <table class="info-table">
-                        <tr><th>출생</th><td>1998년 8월 15일 (서울시 강남구 출생)</td></tr>
-                        <tr><th>신체 / 혈액형</th><td>178cm · 70kg · O형 · 270mm</td></tr>
-                        <tr><th>학력</th><td>명지대학교 건축대학 건축학과 졸업 (17학번 · 2024)<br>프랑스 파리 벨빌 국립건축학교(ENSA Paris-Belleville) 석사 졸업 (2024 ~ 2026)</td></tr>
-                        <tr><th>경력</th><td>파리 장 누벨 건축사무소 (Ateliers Jean Nouvel) 건축가 입사 (2026~)</td></tr>
-                        <tr><th>병역</th><td>육군 제7보병사단 병장 만기전역 (2021.02 ~ 2022.08)</td></tr>
-                        <tr><th>핵심 역량</th><td>빛과 그림자 물성 제어, 산업 유산 도시 재생, 더블 스킨 파사드 디테일</td></tr>
-                        <tr><th>사용 툴</th><td>Rhino 3D, Grasshopper, AutoCAD, Revit, Enscape, Adobe CC</td></tr>
-                    </table>
-                </div>
-
-                <!-- 탭 2: 커리어 연대기 -->
-                <div id="tab-timeline" class="tab-content">
+                <!-- 커리어 & 수상 연대기 (상시 노출) -->
+                <div class="career-block">
+                    <div class="block-label">
+                        <i class="fa-solid fa-timeline"></i> CAREER & EXHIBITION LOG
+                    </div>
                     <div class="timeline">
                         <div class="timeline-item">
                             <span class="time">2026 - 현재</span>
-                            <p><strong>Ateliers Jean Nouvel (Paris)</strong><br>건축 설계팀 정직원 입사 및 금속·유리 이중 외피(Double Skin) 파사드 디테일 설계</p>
+                            <p><strong>Ateliers Jean Nouvel (Paris) · 정직원 입사</strong><br>건축 설계팀 소속, 파리 건축 비엔날레 파빌리온 및 이중 외피 파사드 디테일 설계</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time">2025</span>
+                            <p><strong>파리 학생 건축전 (Salon de l'Architecture Étudiante) 출품</strong><br>수변 문화 공간 프로젝트 〈Seine Light Pavilion〉 선정 및 전시</p>
                         </div>
                         <div class="timeline-item">
                             <span class="time">2024 - 2026</span>
-                            <p><strong>ENSA Paris-Belleville (파리 벨빌 국립건축학교)</strong><br>건축학 석사 과정 졸업 — 수변 공공건축 및 도시 재생 스튜디오</p>
-                        </div>
-                        <div class="timeline-item">
-                            <span class="time">2021.02 - 2022.08</span>
-                            <p><strong>대한민국 육군 제7보병사단</strong><br>병장 만기전역 — 극한의 지형 속에서 지형 분석과 구조적 직관을 체득</p>
+                            <p><strong>ENSA Paris-Belleville (파리 벨빌 국립건축학교) · 석사 졸업</strong><br>수변 공공건축 및 도시 재생 스튜디오 수료 및 석사 학위 취득</p>
                         </div>
                         <div class="timeline-item">
                             <span class="time">2017 - 2024</span>
-                            <p><strong>명지대학교 건축대학 건축학과 (17학번)</strong><br>건축학 학사 졸업 및 졸업작품전 '용산 폐철도 기지 도시재생안' 우수작 선정</p>
+                            <p><strong>명지대학교 건축대학 건축학과 (17학번) · 학사 졸업</strong><br>졸업작품전 〈용산 폐철도 기지 도시재생안〉 우수작 선정</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="time">2021.02 - 2022.08</span>
+                            <p><strong>대한민국 육군 제7보병사단 · 병장 만기전역</strong><br>전방 산악 지형 속에서 지형 분석과 환경 순응형 구조 직관 체득</p>
                         </div>
                     </div>
                 </div>
 
-                <!-- 탭 3: 매거진 미니 인터뷰 & TMI -->
-                <div id="tab-interview" class="tab-content">
-                    <div class="interview-box">
-                        <div class="qna-item">
-                            <h4>Q1. 왜 별명이 '파리의 0.3mm'인가요?</h4>
-                            <p>학부 17학번 시절부터 지금까지 주머니에 항상 0.3mm 제도용 샤프를 넣고 다닙니다. 디지털 렌더링이 화려해질수록 종이 위에 긋는 0.3mm 선 하나의 정확도가 건물의 디테일을 결정한다고 믿기 때문입니다.</p>
-                        </div>
-                        <div class="qna-item">
-                            <h4>Q2. 한국에서의 학부·군 복무 경험이 파리 생활에 어떤 영향을 주었나요?</h4>
-                            <p>전방 부대 복무 시절 거친 산악 지형과 사계절의 극명한 빛 변화를 몸소 겪으며 환경에 순응하는 구조적 직관을 배웠습니다. 명지대 학부에서 다진 시공·구조 기본기 덕분에 장 누벨 사무소에서도 파사드 목업 작업을 주도적으로 풀어낼 수 있었습니다.</p>
-                        </div>
-                        <div class="qna-item">
-                            <h4>Q3. 밤샘 설계 후 파리에서의 나만의 루틴이 있다면?</h4>
-                            <p>새벽 작업이 끝나면 에스프레소 한 잔을 마신 뒤 센강변을 따라 5km 러닝을 합니다. 아침 햇살이 강물과 건물 외벽에 반사되는 각도를 직접 관찰하는 시간이 최고의 영감이 됩니다.</p>
-                        </div>
-                        <div class="qna-item">
-                            <h4>Q4. 의외의 취향이나 작업실 책상 위 애장품이 있나요?</h4>
-                            <p>옷장은 온통 블랙·차콜 무채색뿐이지만, 작업실 책상 위에는 한국에서 직접 챙겨 온 묵직한 황동 샤프와 1990년대 빈티지 건축 잡지가 놓여 있습니다. 비 오는 날 퐁피두 센터 앞 광장에서 철골과 유리를 투과하는 빛을 구경하는 것도 좋아합니다.</p>
-                        </div>
-                        <div class="tmi-tags">
-                            <span>#INTP_디테일집착러</span>
-                            <span>#몰스킨_스케치북_14권째</span>
-                            <span>#센강변_모닝러닝</span>
-                            <span>#황동샤프_애호가</span>
-                            <span>#에스프레소_마니아</span>
-                        </div>
+                <!-- 미니 인터뷰 아코디언 (클릭 인터랙션) -->
+                <div class="qa-accordion-wrap">
+                    <div class="block-label">
+                        <i class="fa-regular fa-comments"></i> ARCHITECT'S MINI INTERVIEW (질문 클릭)
                     </div>
+                    <details class="qa-accordion" open>
+                        <summary>Q1. 왜 별명이 '파리의 0.3mm'인가요?</summary>
+                        <p>학부 17학번 시절부터 지금까지 주머니에 항상 0.3mm 제도용 샤프를 넣고 다닙니다. 디지털 렌더링이 화려해질수록 종이 위에 긋는 0.3mm 선 하나의 정확도가 건물의 디테일을 결정한다고 믿기 때문입니다.</p>
+                    </details>
+                    <details class="qa-accordion">
+                        <summary>Q2. 한국에서의 학부·군 복무 경험이 파리 실무에 어떤 영향을 주었나요?</summary>
+                        <p>전방 부대 복무 시절 거친 산악 지형과 사계절의 극명한 빛 변화를 겪으며 환경에 순응하는 구조적 직관을 배웠습니다. 명지대 학부에서 다진 시공·구조 기본기 덕분에 장 누벨 사무소에서도 파사드 목업 작업을 주도적으로 풀어낼 수 있었습니다.</p>
+                    </details>
                 </div>
-
             </div>
         </div>
     </section>
@@ -144,29 +131,82 @@
         <div class="section-title-wrap">
             <span class="section-num">03</span>
             <h2>ROUTINE & STORY</h2>
-            <p class="sub-title">캠퍼스에서의 사색과 스튜디오에서의 치열한 구축</p>
+            <p class="sub-title">0.3mm의 설계 철학과 파리 스튜디오의 낮과 밤</p>
         </div>
 
+        <!-- 상단 2단 사진 카드: 시간대 대비 & 작업 철학 -->
         <div class="story-grid">
             <div class="story-card">
                 <div class="story-img-wrap">
-                    <img src="assets/images/img_03_campus.jpg" alt="캠퍼스 일상">
+                    <img src="assets/images/img_03_campus.jpg" alt="벨빌 언덕 스케치">
+                    <span class="time-badge">AM 09:30 · BELLEVILLE</span>
                 </div>
                 <div class="story-body">
-                    <span class="story-tag">CAMPUS LIFE · BELLEVILLE</span>
-                    <h3>벨빌 언덕과 파리의 일상 스케치</h3>
-                    <p>주말이면 몰스킨 스케치북을 들고 파리 마레 지구와 벨빌 언덕을 걷습니다. 오래된 석조 건물이 품은 시간의 흔적을 0.3mm 선으로 기록하며, 과거와 현대가 공존하는 디테일을 연구합니다.</p>
+                    <span class="story-tag">DESIGN PHILOSOPHY · ANALOG PRECISION</span>
+                    <h3>화려한 렌더링보다 정확한 0.3mm의 선</h3>
+                    <p>"건축의 본질은 모니터 속 픽셀이 아니라 손끝에서 시작되는 선의 밀도에 있다." 주말 아침이면 몰스킨 스케치북을 들고 파리 마레 지구와 벨빌 언덕을 걸으며, 오래된 석조 건물이 빛을 머금는 비례를 0.3mm 샤프로 기록합니다.</p>
                 </div>
             </div>
 
             <div class="story-card">
                 <div class="story-img-wrap">
-                    <img src="assets/images/img_04_work.jpg" alt="업무 현장">
+                    <img src="assets/images/img_04_work.jpg" alt="장 누벨 스튜디오 야간 작업">
+                    <span class="time-badge">PM 11:40 · ATELIER JEAN NOUVEL</span>
                 </div>
                 <div class="story-body">
-                    <span class="story-tag">STUDIO WORK · JEAN NOUVEL</span>
-                    <h3>장 누벨 사무소에서의 디테일 집착</h3>
-                    <p>파리 장 누벨 사무소에서 빛의 투과율과 물성을 실험하는 모형 작업에 몰두합니다. CAD 도면과 3D 시뮬레이션을 오가며, 빛이 공간에 닿는 매 순간을 설계합니다.</p>
+                    <span class="story-tag">CRAFT & EPISODE · MATERIAL EXPERIMENT</span>
+                    <h3>실수마저 물성으로 바꾸는 집요한 구축</h3>
+                    <p>학부 졸업작품 마감 3시간 전, 우드락 모형에 접착제를 쏟았다가 밤새 칼로 깎아내 오히려 "거친 노출 콘크리트 질감이 살아있다"는 극찬을 받았습니다. 지금도 장 누벨 사무소에서 수많은 파사드 목업을 직접 깎으며 빛의 투과율을 실험합니다.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- 하단 4칸 각주: 사적인 취향 & 인간미 TMI -->
+        <div class="field-notes-wrap">
+            <div class="field-notes-header">
+                <span class="notes-kicker">ARCHITECT'S FIELD NOTES & TMI</span>
+                <h3>완벽주의 설계자 서도현의 사적인 취향</h3>
+            </div>
+
+            <div class="field-notes-grid">
+                <div class="note-card">
+                    <div class="note-top">
+                        <span class="note-num">NOTE 01</span>
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <h4>무채색 옷장의 법칙</h4>
+                    <p>옷장에 똑같은 블랙 모크넥 니트와 다크 차콜 블레이저만 7벌 걸려 있습니다. 아침마다 옷 고르는 시간을 0초로 줄이고, 오직 도면과 모형에만 에너지를 쏟기 위한 나름의 미니멀리즘입니다.</p>
+                    <span class="note-tag">#블랙니트_7벌 #결정피로_제로</span>
+                </div>
+
+                <div class="note-card">
+                    <div class="note-top">
+                        <span class="note-num">NOTE 02</span>
+                        <i class="fa-solid fa-pen-nib"></i>
+                    </div>
+                    <h4>황동 샤프와 90년대 건축 잡지</h4>
+                    <p>최첨단 3D 파라메트릭 툴을 다루면서도 작업실 책상 위엔 한국에서 챙겨 온 묵직한 황동 0.3mm 샤프와 1990년대 빈티지 건축 잡지가 놓여 있습니다. 종이 질감이 주는 아날로그 감성을 아낍니다.</p>
+                    <span class="note-tag">#황동샤프_애호가 #빈티지_아카이브</span>
+                </div>
+
+                <div class="note-card">
+                    <div class="note-top">
+                        <span class="note-num">NOTE 03</span>
+                        <i class="fa-solid fa-bread-slice"></i>
+                    </div>
+                    <h4>블랑제리에서도 발동하는 직업병</h4>
+                    <p>파리 동네 빵집에서 바게트를 고를 때 맛보다 빵 단면 기공(구멍)의 밀도와 아치형 크러스트의 구조적 균형부터 관찰합니다. 빗소리 들으며 퐁피두 센터 철골 구조를 구경하는 것도 소소한 낙입니다.</p>
+                    <span class="note-tag">#바게트_단면측정기 #건축가_직업병</span>
+                </div>
+
+                <div class="note-card">
+                    <div class="note-top">
+                        <span class="note-num">NOTE 04</span>
+                        <i class="fa-solid fa-mug-hot"></i>
+                    </div>
+                    <h4>새벽 마감 후 에스프레소 & 센강 러닝</h4>
+                    <p>밤샘 설계가 끝나면 진한 에스프레소 한 잔을 마신 뒤 센강변을 따라 5km를 달립니다. 동틀 녘 햇살이 강물과 석조 외벽에 반사되는 각도를 직접 관찰하는 시간이 최고의 영감이 됩니다.</p>
+                    <span class="note-tag">#센강변_모닝러닝 #에스프레소_마니아</span>
                 </div>
             </div>
         </div>
