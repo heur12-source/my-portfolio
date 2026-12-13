@@ -221,7 +221,7 @@ section {
 /* 02. Profile 섹션 */
 .profile-grid {
     display: grid;
-    grid-template-columns: 1fr 1.35fr;
+    grid-template-columns: 0.95fr 1.45fr;
     gap: 3.5rem;
     align-items: start;
 }
@@ -265,10 +265,21 @@ section {
     color: #ffffff;
 }
 
+.archive-meta {
+    margin-top: 0.9rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border-color);
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.72rem;
+    color: var(--text-muted);
+    letter-spacing: 0.8px;
+}
+
 .profile-info {
     display: flex;
     flex-direction: column;
-    gap: 1.4rem;
+    gap: 1.6rem;
 }
 
 .info-header {
@@ -307,48 +318,6 @@ section {
     font-weight: 600;
 }
 
-/* 프로필 탭 스타일 */
-.tab-menu {
-    display: flex;
-    gap: 0.6rem;
-    border-bottom: 1px solid var(--border-color);
-    padding-bottom: 0.8rem;
-    flex-wrap: wrap;
-}
-
-.tab-btn {
-    background-color: var(--bg-card);
-    border: 1px solid var(--border-color);
-    color: var(--text-muted);
-    padding: 0.55rem 1.1rem;
-    border-radius: 4px;
-    font-size: 0.85rem;
-    font-weight: 600;
-    cursor: pointer;
-    font-family: inherit;
-    transition: all 0.25s;
-}
-
-.tab-btn:hover {
-    border-color: var(--accent-brown);
-    color: #ffffff;
-}
-
-.tab-btn.active {
-    background-color: var(--deep-brown);
-    border-color: var(--accent-brown);
-    color: #ffffff;
-}
-
-.tab-content {
-    display: none;
-    animation: fadeIn 0.35s ease;
-}
-
-.tab-content.active {
-    display: block;
-}
-
 .info-table {
     width: 100%;
     border-collapse: collapse;
@@ -357,22 +326,39 @@ section {
 .info-table th {
     text-align: left;
     width: 115px;
-    padding: 0.75rem 0;
+    padding: 0.7rem 0;
     color: var(--accent-brown);
     font-size: 0.85rem;
     vertical-align: top;
 }
 
 .info-table td {
-    padding: 0.75rem 0;
+    padding: 0.7rem 0;
     color: var(--text-main);
     font-size: 0.9rem;
     border-bottom: 1px solid var(--border-color);
 }
 
+/* 상시 노출 커리어 & 수상 연대기 */
+.career-block, .qa-accordion-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.block-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--accent-brown);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
 .timeline {
     background: var(--bg-card);
-    padding: 1.5rem;
+    padding: 1.4rem 1.5rem;
     border-radius: 8px;
     border: 1px solid var(--border-color);
 }
@@ -381,7 +367,7 @@ section {
     border-left: 2px solid var(--border-color);
     padding-left: 1.2rem;
     position: relative;
-    margin-bottom: 1.2rem;
+    margin-bottom: 1.1rem;
 }
 
 .timeline-item:last-child {
@@ -400,54 +386,64 @@ section {
 }
 
 .timeline-item .time {
-    font-size: 0.78rem;
+    font-size: 0.76rem;
     color: var(--accent-brown);
     font-weight: 700;
 }
 
 .timeline-item p {
-    font-size: 0.88rem;
-    color: var(--text-main);
-    margin-top: 0.2rem;
-}
-
-/* 인터뷰 & TMI 박스 */
-.interview-box {
-    background: var(--bg-card);
-    padding: 1.5rem;
-    border-radius: 8px;
-    border: 1px solid var(--border-color);
-    display: flex;
-    flex-direction: column;
-    gap: 1.1rem;
-}
-
-.qna-item h4 {
-    font-size: 0.92rem;
-    color: var(--accent-brown);
-    margin-bottom: 0.3rem;
-}
-
-.qna-item p {
     font-size: 0.86rem;
-    color: var(--text-muted);
-    line-height: 1.6;
+    color: var(--text-main);
+    margin-top: 0.15rem;
+    line-height: 1.55;
 }
 
-.tmi-tags {
+/* 미니 인터뷰 아코디언 */
+.qa-accordion {
+    background: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 0.95rem 1.2rem;
+    transition: border-color 0.25s;
+}
+
+.qa-accordion[open] {
+    border-color: var(--accent-brown);
+}
+
+.qa-accordion summary {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #ffffff;
+    cursor: pointer;
+    list-style: none;
     display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    padding-top: 0.5rem;
-    border-top: 1px solid var(--border-color);
+    justify-content: space-between;
+    align-items: center;
 }
 
-.tmi-tags span {
-    font-size: 0.78rem;
-    background-color: rgba(92, 58, 33, 0.3);
+.qa-accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.qa-accordion summary::after {
+    content: '+';
     color: var(--accent-brown);
-    padding: 0.3rem 0.65rem;
-    border-radius: 20px;
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.qa-accordion[open] summary::after {
+    content: '−';
+}
+
+.qa-accordion p {
+    margin-top: 0.75rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border-color);
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    line-height: 1.65;
 }
 
 /* 03. Story 섹션 */
@@ -471,6 +467,7 @@ section {
 }
 
 .story-img-wrap {
+    position: relative;
     aspect-ratio: 4/3;
     overflow: hidden;
 }
@@ -479,6 +476,21 @@ section {
     width: 100%;
     height: 100%;
     object-fit: cover;
+}
+
+.time-badge {
+    position: absolute;
+    top: 1rem;
+    left: 1rem;
+    background-color: rgba(18, 14, 12, 0.85);
+    border: 1px solid var(--accent-brown);
+    color: var(--accent-brown);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+    padding: 0.3rem 0.7rem;
+    border-radius: 4px;
+    backdrop-filter: blur(6px);
 }
 
 .story-body {
@@ -501,7 +513,92 @@ section {
 .story-body p {
     font-size: 0.88rem;
     color: var(--text-muted);
+    line-height: 1.65;
+}
+
+/* 하단 4칸 FIELD NOTES & TMI */
+.field-notes-wrap {
+    margin-top: 3.5rem;
+    padding-top: 2.8rem;
+    border-top: 1px solid var(--border-color);
+}
+
+.field-notes-header {
+    margin-bottom: 1.8rem;
+}
+
+.notes-kicker {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: var(--accent-brown);
+    margin-bottom: 0.35rem;
+}
+
+.field-notes-header h3 {
+    font-size: 1.35rem;
+    color: #ffffff;
+}
+
+.field-notes-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.4rem;
+}
+
+.note-card {
+    background-color: var(--bg-card);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.note-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent-brown);
+}
+
+.note-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.9rem;
+    color: var(--accent-brown);
+}
+
+.note-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.note-card h4 {
+    font-size: 1.02rem;
+    color: #ffffff;
+    margin-bottom: 0.6rem;
+}
+
+.note-card p {
+    font-size: 0.83rem;
+    color: var(--text-muted);
     line-height: 1.6;
+    margin-bottom: 1.1rem;
+}
+
+.note-tag {
+    display: inline-block;
+    font-size: 0.74rem;
+    color: var(--accent-brown);
+    background-color: rgba(92, 58, 33, 0.25);
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    align-self: flex-start;
 }
 
 /* 04. Portfolio 섹션 */
@@ -777,7 +874,7 @@ footer {
         grid-template-columns: 1fr;
         gap: 2rem;
     }
-    .portfolio-grid {
+    .field-notes-grid, .portfolio-grid {
         grid-template-columns: repeat(2, 1fr);
     }
 }
@@ -803,7 +900,7 @@ footer {
         margin-left: 0;
         margin-top: 0.6rem;
     }
-    .portfolio-grid {
+    .field-notes-grid, .portfolio-grid {
         grid-template-columns: 1fr;
     }
     .banner-overlay {
