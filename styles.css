@@ -133,19 +133,32 @@ section {
     margin-top: 0.5rem;
 }
 
-/* 01. Hero 섹션 */
+/* 01. Hero 섹션 (배경 워터마크 미세 크롭 포함) */
 .hero-section {
+    position: relative;
+    overflow: hidden;
     max-width: 100%;
     min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: flex-start;
     padding-left: 8%;
+}
+
+.hero-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(to right, rgba(18, 14, 12, 0.9) 35%, rgba(18, 14, 12, 0.35)), url('assets/images/img_01_hero.jpg');
     background-size: cover;
     background-position: center;
+    transform: scale(1.13);
+    z-index: 0;
 }
 
 .hero-content {
+    position: relative;
+    z-index: 1;
     max-width: 680px;
 }
 
@@ -279,7 +292,7 @@ section {
 .profile-info {
     display: flex;
     flex-direction: column;
-    gap: 1.6rem;
+    gap: 1.4rem;
 }
 
 .info-header {
@@ -318,6 +331,54 @@ section {
     font-weight: 600;
 }
 
+/* 이력 / 연대기 전환 탭 */
+.tab-menu {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.75rem;
+    background-color: var(--bg-card);
+    padding: 0.45rem;
+    border-radius: 8px;
+    border: 1px solid var(--border-color);
+}
+
+.tab-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    color: var(--text-muted);
+    font-family: inherit;
+    font-size: 0.86rem;
+    font-weight: 600;
+    padding: 0.7rem 1rem;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    transition: all 0.25s;
+}
+
+.tab-btn:hover {
+    color: var(--text-main);
+    background-color: rgba(92, 58, 33, 0.2);
+}
+
+.tab-btn.active {
+    background-color: var(--deep-brown);
+    border-color: var(--accent-brown);
+    color: #ffffff;
+}
+
+.tab-content {
+    display: none;
+    animation: fadeIn 0.3s ease;
+}
+
+.tab-content.active {
+    display: block;
+}
+
 .info-table {
     width: 100%;
     border-collapse: collapse;
@@ -326,36 +387,20 @@ section {
 .info-table th {
     text-align: left;
     width: 115px;
-    padding: 0.7rem 0;
+    padding: 0.68rem 0;
     color: var(--accent-brown);
     font-size: 0.85rem;
     vertical-align: top;
 }
 
 .info-table td {
-    padding: 0.7rem 0;
+    padding: 0.68rem 0;
     color: var(--text-main);
-    font-size: 0.9rem;
+    font-size: 0.89rem;
     border-bottom: 1px solid var(--border-color);
 }
 
-/* 상시 노출 커리어 & 수상 연대기 */
-.career-block, .qa-accordion-wrap {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-}
-
-.block-label {
-    font-size: 0.78rem;
-    font-weight: 700;
-    letter-spacing: 1px;
-    color: var(--accent-brown);
-    display: flex;
-    align-items: center;
-    gap: 0.5rem;
-}
-
+/* 커리어 & 수상 연대기 */
 .timeline {
     background: var(--bg-card);
     padding: 1.4rem 1.5rem;
@@ -399,11 +444,28 @@ section {
 }
 
 /* 미니 인터뷰 아코디언 */
+.qa-accordion-wrap {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    margin-top: 0.3rem;
+}
+
+.block-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    color: var(--accent-brown);
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
 .qa-accordion {
     background: var(--bg-card);
     border: 1px solid var(--border-color);
     border-radius: 8px;
-    padding: 0.95rem 1.2rem;
+    padding: 0.9rem 1.2rem;
     transition: border-color 0.25s;
 }
 
@@ -491,6 +553,7 @@ section {
     padding: 0.3rem 0.7rem;
     border-radius: 4px;
     backdrop-filter: blur(6px);
+    z-index: 2;
 }
 
 .story-body {
@@ -634,10 +697,6 @@ section {
     transition: transform 0.4s;
 }
 
-.proj-card:hover .proj-img img {
-    transform: scale(1.05);
-}
-
 .proj-content {
     padding: 1.5rem;
 }
@@ -702,6 +761,7 @@ section {
     justify-content: flex-end;
     align-items: flex-start;
     padding: 2.5rem;
+    z-index: 2;
 }
 
 .banner-overlay .badge {
@@ -868,6 +928,23 @@ footer {
     color: var(--text-muted);
 }
 
+/* 이미지 우측 하단 워터마크 영역 미세 크롭 (1.13배) */
+.profile-img,
+.modal-body img {
+    transform: scale(1.13);
+    clip-path: inset(5.75% round 6px);
+}
+
+.story-img-wrap img,
+.proj-img img,
+.contact-banner img {
+    transform: scale(1.13);
+}
+
+.proj-card:hover .proj-img img {
+    transform: scale(1.18);
+}
+
 /* 반응형 모바일 */
 @media (max-width: 992px) {
     .profile-grid, .story-grid, .contact-info-wrap {
@@ -900,6 +977,9 @@ footer {
         margin-left: 0;
         margin-top: 0.6rem;
     }
+    .tab-menu {
+        grid-template-columns: 1fr;
+    }
     .field-notes-grid, .portfolio-grid {
         grid-template-columns: 1fr;
     }
@@ -912,42 +992,4 @@ footer {
     .contact-info-wrap {
         padding: 2rem 1.5rem;
     }
-}
-/* 이미지 우측 하단 워터마크 영역 미세 크롭 (1.13배) */
-.profile-img,
-.modal-body img {
-    transform: scale(1.13);
-    clip-path: inset(5.75% round 6px);
-}
-
-.story-img-wrap img,
-.proj-img img,
-.contact-banner img {
-    transform: scale(1.13);
-}
-
-.proj-card:hover .proj-img img {
-    transform: scale(1.18);
-}
-/* HOME 메인 배경 이미지 우측 하단 워터마크 미세 크롭 */
-.hero-section {
-    position: relative;
-    overflow: hidden;
-    background-image: none !important;
-}
-
-.hero-section::before {
-    content: '';
-    position: absolute;
-    inset: 0;
-    background-image: linear-gradient(to right, rgba(18, 14, 12, 0.9) 35%, rgba(18, 14, 12, 0.35)), url('assets/images/img_01_hero.jpg');
-    background-size: cover;
-    background-position: center;
-    transform: scale(1.13);
-    z-index: 0;
-}
-
-.hero-content {
-    position: relative;
-    z-index: 1;
 }
