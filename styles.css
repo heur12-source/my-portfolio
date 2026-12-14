@@ -913,18 +913,19 @@ footer {
         padding: 2rem 1.5rem;
     }
 }
-/* 이미지 우측 하단 워터마크 영역 미세 크롭 */
-.profile-img {
-    transform: scale(1.09);
-    clip-path: inset(4.15% round 6px);
+/* 이미지 우측 하단 워터마크 영역 미세 크롭 (1.13배) */
+.profile-img,
+.modal-body img {
+    transform: scale(1.13);
+    clip-path: inset(5.75% round 6px);
 }
 
 .story-img-wrap img,
 .proj-img img,
 .contact-banner img {
-    transform: scale(1.09);
+    transform: scale(1.13);
 }
 
 .proj-card:hover .proj-img img {
-    transform: scale(1.14);
+    transform: scale(1.18);
 }
