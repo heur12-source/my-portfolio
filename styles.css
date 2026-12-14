@@ -1006,3 +1006,28 @@ footer {
         background-position: 78% 20%;
     }
 }
+/* PC / 모바일 맞춤형 줄바꿈 제어 */
+.mo-br {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .pc-br,
+    .pc-dot {
+        display: none;
+    }
+
+    .mo-br {
+        display: inline;
+    }
+
+    .hero-sub {
+        font-size: 1rem;
+        line-height: 1.5;
+    }
+
+    .hero-desc {
+        font-size: 0.92rem;
+        line-height: 1.7;
+    }
+}
