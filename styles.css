@@ -993,3 +993,16 @@ footer {
         padding: 2rem 1.5rem;
     }
 }
+/* 모바일(태블릿·스마트폰)에서 HOME 배경 인물 얼굴 위치 보정 */
+@media (max-width: 768px) {
+    .hero-section {
+        align-items: flex-end;
+        padding-top: 7rem;
+        padding-bottom: 4rem;
+    }
+
+    .hero-section::before {
+        background-image: linear-gradient(to top, rgba(18, 14, 12, 0.95) 35%, rgba(18, 14, 12, 0.35) 75%, rgba(18, 14, 12, 0.3) 100%), url('assets/images/img_01_hero.jpg');
+        background-position: 78% 20%;
+    }
+}
