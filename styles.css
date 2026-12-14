@@ -1043,3 +1043,14 @@ footer {
         letter-spacing: 0.4px;
     }
 }
+/* 모바일 기본 이력 표 좌우 여백 최적화 */
+@media (max-width: 600px) {
+    .info-table th {
+        width: 92px;
+        font-size: 0.82rem;
+    }
+
+    .info-table td {
+        font-size: 0.85rem;
+    }
+}
