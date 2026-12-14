@@ -24,7 +24,7 @@
     </header>
 
     <!-- 01. Hero 섹션 -->
-    <section id="hero" class="hero-section" style="background-image: linear-gradient(to right, rgba(18, 14, 12, 0.9) 35%, rgba(18, 14, 12, 0.35)), url('assets/images/img_01_hero.jpg');">
+    <section id="hero" class="hero-section">
         <div class="hero-content reveal">
             <span class="badge">ARCHITECTURAL DESIGNER & RESEARCHER</span>
             <h1>빛이 머무는<br>그릇을 깎다</h1>
@@ -68,23 +68,32 @@
                     <span class="tag">INTP · 파리의 0.3mm</span>
                 </div>
 
-                <!-- 기본 이력 & 스펙 (상시 노출) -->
-                <table class="info-table">
-                    <tr><th>출생</th><td>1998년 8월 15일 (서울시 강남구 출생)</td></tr>
-                    <tr><th>신체 / 혈액형</th><td>178cm · 70kg · O형 · 270mm</td></tr>
-                    <tr><th>학력</th><td>명지대학교 건축대학 건축학과 졸업 (17학번 · 2024)<br>프랑스 파리 벨빌 국립건축학교(ENSA Paris-Belleville) 석사 졸업 (2024 ~ 2026)</td></tr>
-                    <tr><th>경력</th><td>파리 장 누벨 건축사무소 (Ateliers Jean Nouvel) 건축가 입사 (2026~)</td></tr>
-                    <tr><th>병역</th><td>육군 제7보병사단 병장 만기전역 (2021.02 ~ 2022.08)</td></tr>
-                    <tr><th>핵심 역량</th><td>빛과 그림자 물성 제어, 산업 유산 도시 재생, 더블 스킨 파사드 디테일</td></tr>
-                    <tr><th>사용 툴</th><td>Rhino 3D, Grasshopper, AutoCAD, Revit, Enscape, Adobe CC</td></tr>
-                    <tr><th>수상 / 자격</th><td>명지대 건축전 우수작(2024) · 파리 학생 건축전 선정(2025)<br>프랑스어 공인 인증 DALF C1 · LEED Green Associate</td></tr>
-                </table>
-            
-                <!-- 커리어 & 수상 연대기 (상시 노출) -->
-                <div class="career-block">
-                    <div class="block-label">
-                        <i class="fa-solid fa-timeline"></i> CAREER & EXHIBITION LOG
-                    </div>
+                <!-- 이력 / 연대기 전환 탭 버튼 -->
+                <div class="tab-menu">
+                    <button class="tab-btn active" onclick="switchTab('tab-spec', this)">
+                        <i class="fa-regular fa-address-card"></i> 기본 이력 & 스펙
+                    </button>
+                    <button class="tab-btn" onclick="switchTab('tab-timeline', this)">
+                        <i class="fa-solid fa-timeline"></i> 커리어 & 수상 연대기
+                    </button>
+                </div>
+
+                <!-- 탭 1: 기본 이력 & 스펙 -->
+                <div id="tab-spec" class="tab-content active">
+                    <table class="info-table">
+                        <tr><th>출생</th><td>1998년 8월 15일 (서울시 강남구 출생)</td></tr>
+                        <tr><th>신체 / 혈액형</th><td>178cm · 70kg · O형 · 270mm</td></tr>
+                        <tr><th>학력</th><td>명지대학교 건축대학 건축학과 졸업 (17학번 · 2024)<br>프랑스 파리 벨빌 국립건축학교(ENSA Paris-Belleville) 석사 졸업 (2024 ~ 2026)</td></tr>
+                        <tr><th>경력</th><td>파리 장 누벨 건축사무소 (Ateliers Jean Nouvel) 건축가 입사 (2026~)</td></tr>
+                        <tr><th>병역</th><td>육군 제7보병사단 병장 만기전역 (2021.02 ~ 2022.08)</td></tr>
+                        <tr><th>핵심 역량</th><td>빛과 그림자 물성 제어, 산업 유산 도시 재생, 더블 스킨 파사드 디테일</td></tr>
+                        <tr><th>사용 툴</th><td>Rhino 3D, Grasshopper, AutoCAD, Revit, Enscape, Adobe CC</td></tr>
+                        <tr><th>수상 / 자격</th><td>명지대 건축전 우수작(2024) · 파리 학생 건축전 선정(2025)<br>프랑스어 공인 인증 DALF C1 · LEED Green Associate</td></tr>
+                    </table>
+                </div>
+
+                <!-- 탭 2: 커리어 & 수상 연대기 -->
+                <div id="tab-timeline" class="tab-content">
                     <div class="timeline">
                         <div class="timeline-item">
                             <span class="time">2026 - 현재</span>
@@ -139,13 +148,13 @@
         <div class="story-grid">
             <div class="story-card">
                 <div class="story-img-wrap">
-                    <img src="assets/images/img_03_campus.jpg" alt="벨빌 언덕 스케치">
+                    <img src="assets/images/img_03_campus.jpg" alt="파리 마레 지구 스케치">
                     <span class="time-badge">AM 09:30 · LE MARAIS</span>
                 </div>
                 <div class="story-body">
-                    <span class="story-tag">DESIGN PHILOSOPHY · ANALOG PRECISION</span>
+                    <span class="story-tag">WEEKEND FIELDWORK · ANALOG PRECISION</span>
                     <h3>화려한 렌더링보다 정확한 0.3mm의 선</h3>
-                    <p>"건축의 본질은 모니터 속 픽셀이 아니라 손끝에서 시작되는 선의 밀도에 있다." 주말 아침이면 몰스킨 스케치북을 들고 파리 마레 지구와 벨빌 언덕을 걸으며, 오래된 석조 건물이 빛을 머금는 비례를 0.3mm 샤프로 기록합니다.</p>
+                    <p>"건축의 본질은 모니터 속 픽셀이 아니라 손끝에서 시작되는 선의 밀도에 있다." 주말 아침이면 몰스킨 스케치북을 들고 파리 마레 지구 골목을 걸으며, 수백 년 된 석조 건물이 빛을 머금는 비례를 0.3mm 샤프로 기록합니다.</p>
                 </div>
             </div>
 
